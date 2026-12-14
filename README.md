@@ -2,13 +2,13 @@
 
 An interactive, high-performance **Lottery Data Simulator & Strategy Sandbox** designed to visualize the mathematical reality of lottery odds through multi-year Monte Carlo simulations.
 
-[![Deploy to GitHub Pages](https://github.com/al3xsus/react-4-out-of-20/actions/workflows/deploy.yml/badge.svg)](https://github.com/al3xsus/react-4-out-of-20/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/al3xsus/4-20-lottery-simulation/actions/workflows/deploy.yml/badge.svg)](https://github.com/al3xsus/4-20-lottery-simulation/actions/workflows/deploy.yml)
 
 ## 🎯 Overview
 
 This project refactors a static lottery mockup into a robust simulation tool. It allows users to pick their "lucky" numbers and instantly see how those numbers would perform over up to 50 years of draws. The simulator runs completely client-side using Web Workers to ensure a smooth, non-blocking UI experience even during thousands of iterations.
 
-**Live Demo:** [https://al3xsus.github.io/react-4-out-of-20/](https://al3xsus.github.io/react-4-out-of-20/)
+**Live Demo:** [https://al3xsus.github.io/4-20-lottery-simulation/](https://al3xsus.github.io/4-20-lottery-simulation/)
 
 ## ✨ Key Features
 
@@ -67,7 +67,7 @@ The simulation uses the following mock payout system:
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/al3xsus/react-4-out-of-20.git
+    git clone https://github.com/al3xsus/4-20-lottery-simulation.git
     cd react-4-out-of-20
     ```
 
